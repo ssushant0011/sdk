@@ -10,5 +10,5 @@ name = "blyss"
 crate-type = ["cdylib"]
 
 [dependencies]
-pyo3 = { version = "0.17.1", features = ["extension-module"] }
+pyo3 = { version = "0.24.1", features = ["extension-module"] }
 spiral-rs = { path = "../lib/spiral-rs" }
